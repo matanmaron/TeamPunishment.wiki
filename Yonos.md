@@ -36,5 +36,3 @@ Prisoner's Dilemma
 Prisoner's Dilemma | 
 Unity (game engine) | 
 Matan Maron
-
-<iframe width="1250" height="703" src="https://www.youtube.com/embed/zC4V4cxGlPw" title="Team Punishment Demo 3" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
