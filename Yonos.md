@@ -30,7 +30,7 @@ https://matanmaron.wixsite.com/home
 # **Category**
 Video Games | 
 Unity (game engine) | 
-Prisoner's Dilemma
+Game Theory
 
 # **See Also**
 Prisoner's Dilemma | 
