@@ -1,7 +1,7 @@
-# **PLAY**
+# **Play**
 https://matanmaron.itch.io/yonos
 
-# **ABOUT**
+# **About**
 ![image](https://github.com/matanmaron/TeamPunishment/assets/38442407/d7ee73a8-2cb5-455f-ba87-49764cf5666a)
 
 Yonos is a narrative-driven multiplayer game that delves into the complexities of in-group dynamics, drawing inspiration from game theory principles, particularly the renowned Prisoner's Dilemma. Developed collaboratively by Matan Maron, Guy Yogev, Yotam Shitrit, and Guy Gvili, Yonos was showcased at the 2022 Shenkar Digital Games Graduates' Exhibition in Israel as a 4-Players multiplayer version, where it garnered attention for its innovative gameplay mechanics and thought-provoking narrative.
