@@ -1,4 +1,4 @@
-TO PLAY: https://matanmaron.itch.io/yonos
+# **PLAY** https://matanmaron.itch.io/yonos
 
 ![image](https://github.com/matanmaron/TeamPunishment/assets/38442407/d7ee73a8-2cb5-455f-ba87-49764cf5666a)
 
