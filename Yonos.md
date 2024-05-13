@@ -1,4 +1,4 @@
-# **Play**
+# **Play Now**
 https://matanmaron.itch.io/yonos
 
 # **Yonos**
